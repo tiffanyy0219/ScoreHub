@@ -2,39 +2,6 @@
   "schedule": [
     {
       "league": "EPL",
-      "home": "Leeds United",
-      "away": "Coventry City",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2026-11-28T15:00Z",
-      "gameDate": "2026-11-28T15:00Z",
-      "winner": null
-    },
-    {
-      "league": "EPL",
-      "home": "Manchester United",
-      "away": "Brentford",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2026-11-28T15:00Z",
-      "gameDate": "2026-11-28T15:00Z",
-      "winner": null
-    },
-    {
-      "league": "EPL",
-      "home": "Ipswich Town",
-      "away": "Aston Villa",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2026-11-28T17:30Z",
-      "gameDate": "2026-11-28T17:30Z",
-      "winner": null
-    },
-    {
-      "league": "EPL",
       "home": "Everton",
       "away": "Liverpool",
       "homeScore": null,
@@ -1641,50 +1608,6 @@
     },
     {
       "league": "La Liga",
-      "home": "Real Betis",
-      "away": "Rayo Vallecano",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2026-11-28T13:00Z",
-      "gameDate": "2026-11-28T13:00Z",
-      "winner": null
-    },
-    {
-      "league": "La Liga",
-      "home": "Málaga",
-      "away": "Athletic Club",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2026-11-28T15:15Z",
-      "gameDate": "2026-11-28T15:15Z",
-      "winner": null
-    },
-    {
-      "league": "La Liga",
-      "home": "Elche",
-      "away": "Atlético Madrid",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2026-11-28T17:30Z",
-      "gameDate": "2026-11-28T17:30Z",
-      "winner": null
-    },
-    {
-      "league": "La Liga",
-      "home": "Real Madrid",
-      "away": "Alavés",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2026-11-28T20:00Z",
-      "gameDate": "2026-11-28T20:00Z",
-      "winner": null
-    },
-    {
-      "league": "La Liga",
       "home": "Valencia",
       "away": "Osasuna",
       "homeScore": null,
@@ -2961,61 +2884,6 @@
     },
     {
       "league": "Bundesliga",
-      "home": "FC Cologne",
-      "away": "SV Elversberg",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2026-11-28T14:30Z",
-      "gameDate": "2026-11-28T14:30Z",
-      "winner": null
-    },
-    {
-      "league": "Bundesliga",
-      "home": "Hamburg SV",
-      "away": "Bayern Munich",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2026-11-28T14:30Z",
-      "gameDate": "2026-11-28T14:30Z",
-      "winner": null
-    },
-    {
-      "league": "Bundesliga",
-      "home": "Mainz",
-      "away": "1. FC Union Berlin",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2026-11-28T14:30Z",
-      "gameDate": "2026-11-28T14:30Z",
-      "winner": null
-    },
-    {
-      "league": "Bundesliga",
-      "home": "SC Paderborn 07",
-      "away": "Schalke 04",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2026-11-28T14:30Z",
-      "gameDate": "2026-11-28T14:30Z",
-      "winner": null
-    },
-    {
-      "league": "Bundesliga",
-      "home": "VfB Stuttgart",
-      "away": "Eintracht Frankfurt",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2026-11-28T17:30Z",
-      "gameDate": "2026-11-28T17:30Z",
-      "winner": null
-    },
-    {
-      "league": "Bundesliga",
       "home": "SC Freiburg",
       "away": "RB Leipzig",
       "homeScore": null,
@@ -4134,39 +4002,6 @@
       "status": "scheduled",
       "time": "2027-02-20T20:00Z",
       "gameDate": "2027-02-20T20:00Z",
-      "winner": null
-    },
-    {
-      "league": "Serie A",
-      "home": "Frosinone",
-      "away": "Parma",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2026-11-28T14:00Z",
-      "gameDate": "2026-11-28T14:00Z",
-      "winner": null
-    },
-    {
-      "league": "Serie A",
-      "home": "Torino",
-      "away": "Lazio",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2026-11-28T17:00Z",
-      "gameDate": "2026-11-28T17:00Z",
-      "winner": null
-    },
-    {
-      "league": "Serie A",
-      "home": "Internazionale",
-      "away": "Genoa",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2026-11-28T19:45Z",
-      "gameDate": "2026-11-28T19:45Z",
       "winner": null
     },
     {
@@ -5557,61 +5392,6 @@
     },
     {
       "league": "Ligue 1",
-      "home": "Angers",
-      "away": "Lens",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2026-11-28T16:15Z",
-      "gameDate": "2026-11-28T16:15Z",
-      "winner": null
-    },
-    {
-      "league": "Ligue 1",
-      "home": "Le Havre AC",
-      "away": "Strasbourg",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2026-11-28T19:45Z",
-      "gameDate": "2026-11-28T19:45Z",
-      "winner": null
-    },
-    {
-      "league": "Ligue 1",
-      "home": "Le Mans",
-      "away": "Lille",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2026-11-28T19:45Z",
-      "gameDate": "2026-11-28T19:45Z",
-      "winner": null
-    },
-    {
-      "league": "Ligue 1",
-      "home": "Nice",
-      "away": "Troyes",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2026-11-28T19:45Z",
-      "gameDate": "2026-11-28T19:45Z",
-      "winner": null
-    },
-    {
-      "league": "Ligue 1",
-      "home": "Paris Saint-Germain",
-      "away": "Lorient",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2026-11-28T19:45Z",
-      "gameDate": "2026-11-28T19:45Z",
-      "winner": null
-    },
-    {
-      "league": "Ligue 1",
       "home": "AJ Auxerre",
       "away": "Marseille",
       "homeScore": null,
@@ -6535,5 +6315,5 @@
       "winner": null
     }
   ],
-  "updatedAt": "2026-11-28T20:33:11.693Z"
+  "updatedAt": "2026-11-29T01:38:52.700Z"
 }
