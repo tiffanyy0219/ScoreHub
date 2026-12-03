@@ -2,138 +2,6 @@
   "schedule": [
     {
       "league": "NBA",
-      "home": "Detroit Pistons",
-      "away": "Memphis Grizzlies",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2026-12-03T00:00Z",
-      "gameDate": "2026-12-03T00:00Z",
-      "liveInfo": null,
-      "winner": null
-    },
-    {
-      "league": "NBA",
-      "home": "Philadelphia 76ers",
-      "away": "Denver Nuggets",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2026-12-03T00:00Z",
-      "gameDate": "2026-12-03T00:00Z",
-      "liveInfo": null,
-      "winner": null
-    },
-    {
-      "league": "NBA",
-      "home": "Boston Celtics",
-      "away": "Charlotte Hornets",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2026-12-03T00:30Z",
-      "gameDate": "2026-12-03T00:30Z",
-      "liveInfo": null,
-      "winner": null
-    },
-    {
-      "league": "NBA",
-      "home": "Dallas Mavericks",
-      "away": "Orlando Magic",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2026-12-03T01:00Z",
-      "gameDate": "2026-12-03T01:00Z",
-      "liveInfo": null,
-      "winner": null
-    },
-    {
-      "league": "NBA",
-      "home": "Milwaukee Bucks",
-      "away": "New York Knicks",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2026-12-03T01:00Z",
-      "gameDate": "2026-12-03T01:00Z",
-      "liveInfo": null,
-      "winner": null
-    },
-    {
-      "league": "NBA",
-      "home": "New Orleans Pelicans",
-      "away": "Los Angeles Lakers",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2026-12-03T01:00Z",
-      "gameDate": "2026-12-03T01:00Z",
-      "liveInfo": null,
-      "winner": null
-    },
-    {
-      "league": "NBA",
-      "home": "Oklahoma City Thunder",
-      "away": "Brooklyn Nets",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2026-12-03T01:00Z",
-      "gameDate": "2026-12-03T01:00Z",
-      "liveInfo": null,
-      "winner": null
-    },
-    {
-      "league": "NBA",
-      "home": "Atlanta Hawks",
-      "away": "Indiana Pacers",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2026-12-03T01:00Z",
-      "gameDate": "2026-12-03T01:00Z",
-      "liveInfo": null,
-      "winner": null
-    },
-    {
-      "league": "NBA",
-      "home": "San Antonio Spurs",
-      "away": "Toronto Raptors",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2026-12-03T01:00Z",
-      "gameDate": "2026-12-03T01:00Z",
-      "liveInfo": null,
-      "winner": null
-    },
-    {
-      "league": "NBA",
-      "home": "Phoenix Suns",
-      "away": "Sacramento Kings",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2026-12-03T02:00Z",
-      "gameDate": "2026-12-03T02:00Z",
-      "liveInfo": null,
-      "winner": null
-    },
-    {
-      "league": "NBA",
-      "home": "LA Clippers",
-      "away": "Minnesota Timberwolves",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2026-12-03T03:30Z",
-      "gameDate": "2026-12-03T03:30Z",
-      "liveInfo": null,
-      "winner": null
-    },
-    {
-      "league": "NBA",
       "home": "Miami Heat",
       "away": "Washington Wizards",
       "homeScore": null,
@@ -7247,6 +7115,114 @@
       "gameDate": "2027-03-02T02:30Z",
       "liveInfo": null,
       "winner": null
+    },
+    {
+      "league": "NBA",
+      "home": "Indiana Pacers",
+      "away": "Boston Celtics",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "scheduled",
+      "time": "2027-03-03T00:00Z",
+      "gameDate": "2027-03-03T00:00Z",
+      "liveInfo": null,
+      "winner": null
+    },
+    {
+      "league": "NBA",
+      "home": "Orlando Magic",
+      "away": "Los Angeles Lakers",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "scheduled",
+      "time": "2027-03-03T00:00Z",
+      "gameDate": "2027-03-03T00:00Z",
+      "liveInfo": null,
+      "winner": null
+    },
+    {
+      "league": "NBA",
+      "home": "Miami Heat",
+      "away": "Toronto Raptors",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "scheduled",
+      "time": "2027-03-03T00:30Z",
+      "gameDate": "2027-03-03T00:30Z",
+      "liveInfo": null,
+      "winner": null
+    },
+    {
+      "league": "NBA",
+      "home": "New York Knicks",
+      "away": "Memphis Grizzlies",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "scheduled",
+      "time": "2027-03-03T00:30Z",
+      "gameDate": "2027-03-03T00:30Z",
+      "liveInfo": null,
+      "winner": null
+    },
+    {
+      "league": "NBA",
+      "home": "Dallas Mavericks",
+      "away": "Golden State Warriors",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "scheduled",
+      "time": "2027-03-03T01:00Z",
+      "gameDate": "2027-03-03T01:00Z",
+      "liveInfo": null,
+      "winner": null
+    },
+    {
+      "league": "NBA",
+      "home": "Milwaukee Bucks",
+      "away": "Detroit Pistons",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "scheduled",
+      "time": "2027-03-03T01:00Z",
+      "gameDate": "2027-03-03T01:00Z",
+      "liveInfo": null,
+      "winner": null
+    },
+    {
+      "league": "NBA",
+      "home": "Oklahoma City Thunder",
+      "away": "Minnesota Timberwolves",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "scheduled",
+      "time": "2027-03-03T01:00Z",
+      "gameDate": "2027-03-03T01:00Z",
+      "liveInfo": null,
+      "winner": null
+    },
+    {
+      "league": "NBA",
+      "home": "Sacramento Kings",
+      "away": "Washington Wizards",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "scheduled",
+      "time": "2027-03-03T03:00Z",
+      "gameDate": "2027-03-03T03:00Z",
+      "liveInfo": null,
+      "winner": null
+    },
+    {
+      "league": "NBA",
+      "home": "Portland Trail Blazers",
+      "away": "LA Clippers",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "scheduled",
+      "time": "2027-03-03T04:00Z",
+      "gameDate": "2027-03-03T04:00Z",
+      "liveInfo": null,
+      "winner": null
     }
   ],
   "standings": [
@@ -7261,27 +7237,21 @@
       "rows": [
         [
           "Milwaukee Bucks",
-          "4",
+          "5",
           "18",
-          "0.182"
+          "0.217"
         ],
         [
-          "Brooklyn Nets",
+          "Charlotte Hornets",
           "5",
           "15",
           "0.250"
         ],
         [
-          "Charlotte Hornets",
-          "5",
-          "14",
-          "0.263"
-        ],
-        [
-          "Indiana Pacers",
-          "7",
-          "14",
-          "0.333"
+          "Brooklyn Nets",
+          "6",
+          "15",
+          "0.286"
         ],
         [
           "Washington Wizards",
@@ -7290,10 +7260,16 @@
           "0.333"
         ],
         [
+          "Indiana Pacers",
+          "8",
+          "14",
+          "0.364"
+        ],
+        [
           "Toronto Raptors",
           "8",
-          "12",
-          "0.400"
+          "13",
+          "0.381"
         ],
         [
           "Chicago Bulls",
@@ -7309,18 +7285,18 @@
         ],
         [
           "Orlando Magic",
-          "9",
           "10",
-          "0.474"
+          "10",
+          "0.500"
         ],
         [
           "New York Knicks",
           "12",
-          "9",
-          "0.571"
+          "10",
+          "0.545"
         ],
         [
-          "Boston Celtics",
+          "Atlanta Hawks",
           "13",
           "8",
           "0.619"
@@ -7332,22 +7308,22 @@
           "0.650"
         ],
         [
-          "Detroit Pistons",
-          "13",
-          "7",
-          "0.650"
+          "Boston Celtics",
+          "14",
+          "8",
+          "0.636"
         ],
         [
-          "Atlanta Hawks",
-          "13",
+          "Detroit Pistons",
+          "14",
           "7",
-          "0.650"
+          "0.667"
         ],
         [
           "Philadelphia 76ers",
-          "17",
+          "18",
           "5",
-          "0.773"
+          "0.783"
         ]
       ]
     },
@@ -7363,8 +7339,8 @@
         [
           "Sacramento Kings",
           "2",
-          "18",
-          "0.100"
+          "19",
+          "0.095"
         ],
         [
           "Utah Jazz",
@@ -7375,26 +7351,26 @@
         [
           "LA Clippers",
           "5",
-          "15",
-          "0.250"
+          "16",
+          "0.238"
         ],
         [
           "New Orleans Pelicans",
           "7",
-          "15",
-          "0.318"
+          "16",
+          "0.304"
         ],
         [
           "Phoenix Suns",
-          "9",
+          "10",
           "11",
-          "0.450"
+          "0.476"
         ],
         [
           "Oklahoma City Thunder",
           "11",
-          "10",
-          "0.524"
+          "11",
+          "0.500"
         ],
         [
           "Golden State Warriors",
@@ -7405,14 +7381,14 @@
         [
           "Denver Nuggets",
           "11",
-          "8",
-          "0.579"
+          "9",
+          "0.550"
         ],
         [
           "Dallas Mavericks",
           "12",
-          "8",
-          "0.600"
+          "9",
+          "0.571"
         ],
         [
           "Portland Trail Blazers",
@@ -7423,20 +7399,14 @@
         [
           "Memphis Grizzlies",
           "15",
-          "7",
-          "0.682"
+          "8",
+          "0.652"
         ],
         [
           "Minnesota Timberwolves",
-          "16",
+          "17",
           "6",
-          "0.727"
-        ],
-        [
-          "Los Angeles Lakers",
-          "16",
-          "5",
-          "0.762"
+          "0.739"
         ],
         [
           "Houston Rockets",
@@ -7445,13 +7415,19 @@
           "0.773"
         ],
         [
-          "San Antonio Spurs",
+          "Los Angeles Lakers",
           "17",
           "5",
           "0.773"
+        ],
+        [
+          "San Antonio Spurs",
+          "18",
+          "5",
+          "0.783"
         ]
       ]
     }
   ],
-  "updatedAt": "2026-12-02T08:55:54.335Z"
+  "updatedAt": "2026-12-03T11:15:16.916Z"
 }

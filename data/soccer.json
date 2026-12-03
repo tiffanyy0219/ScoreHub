@@ -2,94 +2,6 @@
   "schedule": [
     {
       "league": "EPL",
-      "home": "Chelsea",
-      "away": "Crystal Palace",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2026-12-02T19:30Z",
-      "gameDate": "2026-12-02T19:30Z",
-      "winner": null
-    },
-    {
-      "league": "EPL",
-      "home": "Hull City",
-      "away": "Nottingham Forest",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2026-12-02T19:30Z",
-      "gameDate": "2026-12-02T19:30Z",
-      "winner": null
-    },
-    {
-      "league": "EPL",
-      "home": "Liverpool",
-      "away": "Sunderland",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2026-12-02T19:30Z",
-      "gameDate": "2026-12-02T19:30Z",
-      "winner": null
-    },
-    {
-      "league": "EPL",
-      "home": "Manchester City",
-      "away": "Leeds United",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2026-12-02T19:30Z",
-      "gameDate": "2026-12-02T19:30Z",
-      "winner": null
-    },
-    {
-      "league": "EPL",
-      "home": "AFC Bournemouth",
-      "away": "Brighton & Hove Albion",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2026-12-02T20:15Z",
-      "gameDate": "2026-12-02T20:15Z",
-      "winner": null
-    },
-    {
-      "league": "EPL",
-      "home": "Aston Villa",
-      "away": "Everton",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2026-12-02T20:15Z",
-      "gameDate": "2026-12-02T20:15Z",
-      "winner": null
-    },
-    {
-      "league": "EPL",
-      "home": "Brentford",
-      "away": "Arsenal",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2026-12-02T20:15Z",
-      "gameDate": "2026-12-02T20:15Z",
-      "winner": null
-    },
-    {
-      "league": "EPL",
-      "home": "Newcastle United",
-      "away": "Manchester United",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2026-12-02T20:15Z",
-      "gameDate": "2026-12-02T20:15Z",
-      "winner": null
-    },
-    {
-      "league": "EPL",
       "home": "Tottenham Hotspur",
       "away": "Fulham",
       "homeScore": null,
@@ -1637,28 +1549,6 @@
       "status": "scheduled",
       "time": "2027-02-27T15:00Z",
       "gameDate": "2027-02-27T15:00Z",
-      "winner": null
-    },
-    {
-      "league": "La Liga",
-      "home": "Real Sociedad",
-      "away": "Real Madrid",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2026-12-02T18:00Z",
-      "gameDate": "2026-12-02T18:00Z",
-      "winner": null
-    },
-    {
-      "league": "La Liga",
-      "home": "Barcelona",
-      "away": "Atlético Madrid",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2026-12-02T20:30Z",
-      "gameDate": "2026-12-02T20:30Z",
       "winner": null
     },
     {
@@ -6579,5 +6469,5 @@
       "winner": null
     }
   ],
-  "updatedAt": "2026-12-02T08:58:54.337Z"
+  "updatedAt": "2026-12-03T11:18:42.845Z"
 }
