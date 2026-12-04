@@ -1960,19 +1960,19 @@
     },
     {
       "league": "La Liga",
-      "home": "Deportivo",
-      "away": "Real Madrid",
+      "home": "Getafe",
+      "away": "Levante",
       "homeScore": null,
       "awayScore": null,
       "status": "scheduled",
-      "time": "2026-12-20T20:00Z",
-      "gameDate": "2026-12-20T20:00Z",
+      "time": "2026-12-20T17:30Z",
+      "gameDate": "2026-12-20T17:30Z",
       "winner": null
     },
     {
       "league": "La Liga",
-      "home": "Getafe",
-      "away": "Levante",
+      "home": "Deportivo",
+      "away": "Real Madrid",
       "homeScore": null,
       "awayScore": null,
       "status": "scheduled",
@@ -6667,5 +6667,5 @@
       "winner": null
     }
   ],
-  "updatedAt": "2026-12-04T07:24:33.755Z"
+  "updatedAt": "2026-12-04T16:15:48.390Z"
 }

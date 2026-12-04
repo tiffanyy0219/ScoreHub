@@ -343,8 +343,8 @@
       "homeScore": null,
       "awayScore": null,
       "status": "scheduled",
-      "time": "2026-12-11T05:00Z",
-      "gameDate": "2026-12-11T05:00Z",
+      "time": "2026-12-12T01:00Z",
+      "gameDate": "2026-12-12T01:00Z",
       "liveInfo": null,
       "winner": null
     },
@@ -7477,5 +7477,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-04T07:20:28.466Z"
+  "updatedAt": "2026-12-04T16:12:16.865Z"
 }
