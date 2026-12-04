@@ -2,17 +2,6 @@
   "schedule": [
     {
       "league": "EPL",
-      "home": "Tottenham Hotspur",
-      "away": "Fulham",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2026-12-03T20:00Z",
-      "gameDate": "2026-12-03T20:00Z",
-      "winner": null
-    },
-    {
-      "league": "EPL",
       "home": "Chelsea",
       "away": "Liverpool",
       "homeScore": null,
@@ -1549,6 +1538,116 @@
       "status": "scheduled",
       "time": "2027-02-27T15:00Z",
       "gameDate": "2027-02-27T15:00Z",
+      "winner": null
+    },
+    {
+      "league": "EPL",
+      "home": "AFC Bournemouth",
+      "away": "Tottenham Hotspur",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "scheduled",
+      "time": "2027-03-03T20:00Z",
+      "gameDate": "2027-03-03T20:00Z",
+      "winner": null
+    },
+    {
+      "league": "EPL",
+      "home": "Arsenal",
+      "away": "Crystal Palace",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "scheduled",
+      "time": "2027-03-03T20:00Z",
+      "gameDate": "2027-03-03T20:00Z",
+      "winner": null
+    },
+    {
+      "league": "EPL",
+      "home": "Brentford",
+      "away": "Ipswich Town",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "scheduled",
+      "time": "2027-03-03T20:00Z",
+      "gameDate": "2027-03-03T20:00Z",
+      "winner": null
+    },
+    {
+      "league": "EPL",
+      "home": "Brighton & Hove Albion",
+      "away": "Fulham",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "scheduled",
+      "time": "2027-03-03T20:00Z",
+      "gameDate": "2027-03-03T20:00Z",
+      "winner": null
+    },
+    {
+      "league": "EPL",
+      "home": "Chelsea",
+      "away": "Coventry City",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "scheduled",
+      "time": "2027-03-03T20:00Z",
+      "gameDate": "2027-03-03T20:00Z",
+      "winner": null
+    },
+    {
+      "league": "EPL",
+      "home": "Leeds United",
+      "away": "Hull City",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "scheduled",
+      "time": "2027-03-03T20:00Z",
+      "gameDate": "2027-03-03T20:00Z",
+      "winner": null
+    },
+    {
+      "league": "EPL",
+      "home": "Liverpool",
+      "away": "Aston Villa",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "scheduled",
+      "time": "2027-03-03T20:00Z",
+      "gameDate": "2027-03-03T20:00Z",
+      "winner": null
+    },
+    {
+      "league": "EPL",
+      "home": "Manchester City",
+      "away": "Everton",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "scheduled",
+      "time": "2027-03-03T20:00Z",
+      "gameDate": "2027-03-03T20:00Z",
+      "winner": null
+    },
+    {
+      "league": "EPL",
+      "home": "Nottingham Forest",
+      "away": "Newcastle United",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "scheduled",
+      "time": "2027-03-03T20:00Z",
+      "gameDate": "2027-03-03T20:00Z",
+      "winner": null
+    },
+    {
+      "league": "EPL",
+      "home": "Sunderland",
+      "away": "Manchester United",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "scheduled",
+      "time": "2027-03-03T20:00Z",
+      "gameDate": "2027-03-03T20:00Z",
       "winner": null
     },
     {
@@ -4049,6 +4148,105 @@
       "winner": null
     },
     {
+      "league": "Bundesliga",
+      "home": "1. FC Union Berlin",
+      "away": "FC Augsburg",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "scheduled",
+      "time": "2027-03-03T20:00Z",
+      "gameDate": "2027-03-03T20:00Z",
+      "winner": null
+    },
+    {
+      "league": "Bundesliga",
+      "home": "Bayer Leverkusen",
+      "away": "TSG Hoffenheim",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "scheduled",
+      "time": "2027-03-03T20:00Z",
+      "gameDate": "2027-03-03T20:00Z",
+      "winner": null
+    },
+    {
+      "league": "Bundesliga",
+      "home": "Bayern Munich",
+      "away": "SC Freiburg",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "scheduled",
+      "time": "2027-03-03T20:00Z",
+      "gameDate": "2027-03-03T20:00Z",
+      "winner": null
+    },
+    {
+      "league": "Bundesliga",
+      "home": "Borussia Mönchengladbach",
+      "away": "VfB Stuttgart",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "scheduled",
+      "time": "2027-03-03T20:00Z",
+      "gameDate": "2027-03-03T20:00Z",
+      "winner": null
+    },
+    {
+      "league": "Bundesliga",
+      "home": "Eintracht Frankfurt",
+      "away": "Borussia Dortmund",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "scheduled",
+      "time": "2027-03-03T20:00Z",
+      "gameDate": "2027-03-03T20:00Z",
+      "winner": null
+    },
+    {
+      "league": "Bundesliga",
+      "home": "Hamburg SV",
+      "away": "SC Paderborn 07",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "scheduled",
+      "time": "2027-03-03T20:00Z",
+      "gameDate": "2027-03-03T20:00Z",
+      "winner": null
+    },
+    {
+      "league": "Bundesliga",
+      "home": "Schalke 04",
+      "away": "FC Cologne",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "scheduled",
+      "time": "2027-03-03T20:00Z",
+      "gameDate": "2027-03-03T20:00Z",
+      "winner": null
+    },
+    {
+      "league": "Bundesliga",
+      "home": "SV Elversberg",
+      "away": "RB Leipzig",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "scheduled",
+      "time": "2027-03-03T20:00Z",
+      "gameDate": "2027-03-03T20:00Z",
+      "winner": null
+    },
+    {
+      "league": "Bundesliga",
+      "home": "Werder Bremen",
+      "away": "Mainz",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "scheduled",
+      "time": "2027-03-03T20:00Z",
+      "gameDate": "2027-03-03T20:00Z",
+      "winner": null
+    },
+    {
       "league": "Serie A",
       "home": "Bologna",
       "away": "AS Roma",
@@ -6469,5 +6667,5 @@
       "winner": null
     }
   ],
-  "updatedAt": "2026-12-03T11:18:42.845Z"
+  "updatedAt": "2026-12-04T07:24:33.755Z"
 }
