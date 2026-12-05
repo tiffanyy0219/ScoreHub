@@ -1982,24 +1982,13 @@
     },
     {
       "league": "La Liga",
-      "home": "Celta Vigo",
-      "away": "Deportivo",
+      "home": "Rayo Vallecano",
+      "away": "Atlético Madrid",
       "homeScore": null,
       "awayScore": null,
       "status": "scheduled",
-      "time": "2027-01-03T20:00Z",
-      "gameDate": "2027-01-03T20:00Z",
-      "winner": null
-    },
-    {
-      "league": "La Liga",
-      "home": "Espanyol",
-      "away": "Barcelona",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2027-01-03T20:00Z",
-      "gameDate": "2027-01-03T20:00Z",
+      "time": "2027-01-02T13:00Z",
+      "gameDate": "2027-01-02T13:00Z",
       "winner": null
     },
     {
@@ -2009,8 +1998,52 @@
       "homeScore": null,
       "awayScore": null,
       "status": "scheduled",
-      "time": "2027-01-03T20:00Z",
-      "gameDate": "2027-01-03T20:00Z",
+      "time": "2027-01-02T15:15Z",
+      "gameDate": "2027-01-02T15:15Z",
+      "winner": null
+    },
+    {
+      "league": "La Liga",
+      "home": "Real Sociedad",
+      "away": "Osasuna",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "scheduled",
+      "time": "2027-01-02T17:30Z",
+      "gameDate": "2027-01-02T17:30Z",
+      "winner": null
+    },
+    {
+      "league": "La Liga",
+      "home": "Espanyol",
+      "away": "Barcelona",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "scheduled",
+      "time": "2027-01-02T20:00Z",
+      "gameDate": "2027-01-02T20:00Z",
+      "winner": null
+    },
+    {
+      "league": "La Liga",
+      "home": "Villarreal",
+      "away": "Sevilla",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "scheduled",
+      "time": "2027-01-03T13:00Z",
+      "gameDate": "2027-01-03T13:00Z",
+      "winner": null
+    },
+    {
+      "league": "La Liga",
+      "home": "Real Madrid",
+      "away": "Getafe",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "scheduled",
+      "time": "2027-01-03T15:15Z",
+      "gameDate": "2027-01-03T15:15Z",
       "winner": null
     },
     {
@@ -2020,8 +2053,8 @@
       "homeScore": null,
       "awayScore": null,
       "status": "scheduled",
-      "time": "2027-01-03T20:00Z",
-      "gameDate": "2027-01-03T20:00Z",
+      "time": "2027-01-03T17:30Z",
+      "gameDate": "2027-01-03T17:30Z",
       "winner": null
     },
     {
@@ -2031,14 +2064,14 @@
       "homeScore": null,
       "awayScore": null,
       "status": "scheduled",
-      "time": "2027-01-03T20:00Z",
-      "gameDate": "2027-01-03T20:00Z",
+      "time": "2027-01-03T17:30Z",
+      "gameDate": "2027-01-03T17:30Z",
       "winner": null
     },
     {
       "league": "La Liga",
-      "home": "Rayo Vallecano",
-      "away": "Atlético Madrid",
+      "home": "Celta Vigo",
+      "away": "Deportivo",
       "homeScore": null,
       "awayScore": null,
       "status": "scheduled",
@@ -2053,41 +2086,8 @@
       "homeScore": null,
       "awayScore": null,
       "status": "scheduled",
-      "time": "2027-01-03T20:00Z",
-      "gameDate": "2027-01-03T20:00Z",
-      "winner": null
-    },
-    {
-      "league": "La Liga",
-      "home": "Real Madrid",
-      "away": "Getafe",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2027-01-03T20:00Z",
-      "gameDate": "2027-01-03T20:00Z",
-      "winner": null
-    },
-    {
-      "league": "La Liga",
-      "home": "Real Sociedad",
-      "away": "Osasuna",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2027-01-03T20:00Z",
-      "gameDate": "2027-01-03T20:00Z",
-      "winner": null
-    },
-    {
-      "league": "La Liga",
-      "home": "Villarreal",
-      "away": "Sevilla",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2027-01-03T20:00Z",
-      "gameDate": "2027-01-03T20:00Z",
+      "time": "2027-01-04T20:00Z",
+      "gameDate": "2027-01-04T20:00Z",
       "winner": null
     },
     {
@@ -6623,5 +6623,5 @@
       "winner": null
     }
   ],
-  "updatedAt": "2026-12-05T04:42:45.106Z"
+  "updatedAt": "2026-12-05T13:53:21.516Z"
 }
