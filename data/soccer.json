@@ -1652,17 +1652,6 @@
     },
     {
       "league": "La Liga",
-      "home": "Alavés",
-      "away": "Espanyol",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2026-12-04T20:00Z",
-      "gameDate": "2026-12-04T20:00Z",
-      "winner": null
-    },
-    {
-      "league": "La Liga",
       "home": "Racing Santander",
       "away": "Deportivo",
       "homeScore": null,
@@ -2961,17 +2950,6 @@
     },
     {
       "league": "Bundesliga",
-      "home": "Bayern Munich",
-      "away": "SC Paderborn 07",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2026-12-04T19:30Z",
-      "gameDate": "2026-12-04T19:30Z",
-      "winner": null
-    },
-    {
-      "league": "Bundesliga",
       "home": "1. FC Union Berlin",
       "away": "Hamburg SV",
       "homeScore": null,
@@ -4244,17 +4222,6 @@
       "status": "scheduled",
       "time": "2027-03-03T20:00Z",
       "gameDate": "2027-03-03T20:00Z",
-      "winner": null
-    },
-    {
-      "league": "Serie A",
-      "home": "Bologna",
-      "away": "AS Roma",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2026-12-04T19:45Z",
-      "gameDate": "2026-12-04T19:45Z",
       "winner": null
     },
     {
@@ -5678,17 +5645,6 @@
     },
     {
       "league": "Ligue 1",
-      "home": "Toulouse",
-      "away": "Paris Saint-Germain",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2026-12-04T19:45Z",
-      "gameDate": "2026-12-04T19:45Z",
-      "winner": null
-    },
-    {
-      "league": "Ligue 1",
       "home": "Lille",
       "away": "AJ Auxerre",
       "homeScore": null,
@@ -6667,5 +6623,5 @@
       "winner": null
     }
   ],
-  "updatedAt": "2026-12-04T23:24:26.786Z"
+  "updatedAt": "2026-12-05T04:42:45.106Z"
 }
