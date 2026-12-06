@@ -134,25 +134,25 @@
     },
     {
       "league": "NBA",
-      "home": "TBD",
-      "away": "TBD",
+      "home": "Atlanta Hawks",
+      "away": "Boston Celtics",
       "homeScore": null,
       "awayScore": null,
       "status": "scheduled",
-      "time": "2026-12-08T05:00Z",
-      "gameDate": "2026-12-08T05:00Z",
+      "time": "2026-12-09T00:00Z",
+      "gameDate": "2026-12-09T00:00Z",
       "liveInfo": null,
       "winner": null
     },
     {
       "league": "NBA",
-      "home": "TBD",
+      "home": "Memphis Grizzlies",
       "away": "San Antonio Spurs",
       "homeScore": null,
       "awayScore": null,
       "status": "scheduled",
-      "time": "2026-12-08T05:00Z",
-      "gameDate": "2026-12-08T05:00Z",
+      "time": "2026-12-09T02:30Z",
+      "gameDate": "2026-12-09T02:30Z",
       "liveInfo": null,
       "winner": null
     },
@@ -194,6 +194,18 @@
     },
     {
       "league": "NBA",
+      "home": "Philadelphia 76ers",
+      "away": "Detroit Pistons",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "scheduled",
+      "time": "2026-12-11T00:00Z",
+      "gameDate": "2026-12-11T00:00Z",
+      "liveInfo": null,
+      "winner": null
+    },
+    {
+      "league": "NBA",
       "home": "Brooklyn Nets",
       "away": "New Orleans Pelicans",
       "homeScore": null,
@@ -220,6 +232,18 @@
       "league": "NBA",
       "home": "Milwaukee Bucks",
       "away": "Toronto Raptors",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "scheduled",
+      "time": "2026-12-11T01:00Z",
+      "gameDate": "2026-12-11T01:00Z",
+      "liveInfo": null,
+      "winner": null
+    },
+    {
+      "league": "NBA",
+      "home": "Dallas Mavericks",
+      "away": "Portland Trail Blazers",
       "homeScore": null,
       "awayScore": null,
       "status": "scheduled",
@@ -7470,7 +7494,7 @@
           "0.636"
         ],
         [
-          "Boston Celtics",
+          "Detroit Pistons",
           "14",
           "8",
           "0.636"
@@ -7482,10 +7506,10 @@
           "0.667"
         ],
         [
-          "Detroit Pistons",
-          "14",
-          "7",
-          "0.667"
+          "Boston Celtics",
+          "15",
+          "8",
+          "0.652"
         ],
         [
           "Philadelphia 76ers",
@@ -7559,16 +7583,16 @@
           "0.545"
         ],
         [
-          "Memphis Grizzlies",
+          "Portland Trail Blazers",
           "15",
           "8",
           "0.652"
         ],
         [
-          "Portland Trail Blazers",
-          "15",
-          "7",
-          "0.682"
+          "Memphis Grizzlies",
+          "16",
+          "8",
+          "0.667"
         ],
         [
           "Minnesota Timberwolves",
@@ -7597,5 +7621,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-06T02:46:11.032Z"
+  "updatedAt": "2026-12-06T10:58:51.137Z"
 }
