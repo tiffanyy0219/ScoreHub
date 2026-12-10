@@ -1542,17 +1542,6 @@
     },
     {
       "league": "La Liga",
-      "home": "Rayo Vallecano",
-      "away": "Athletic Club",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2026-12-09T19:00Z",
-      "gameDate": "2026-12-09T19:00Z",
-      "winner": null
-    },
-    {
-      "league": "La Liga",
       "home": "Elche",
       "away": "Sevilla",
       "homeScore": null,
@@ -6557,5 +6546,5 @@
       "winner": null
     }
   ],
-  "updatedAt": "2026-12-09T19:30:43.030Z"
+  "updatedAt": "2026-12-10T08:35:50.789Z"
 }
