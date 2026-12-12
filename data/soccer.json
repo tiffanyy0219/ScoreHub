@@ -1542,17 +1542,6 @@
     },
     {
       "league": "La Liga",
-      "home": "Elche",
-      "away": "Sevilla",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2026-12-11T20:00Z",
-      "gameDate": "2026-12-11T20:00Z",
-      "winner": null
-    },
-    {
-      "league": "La Liga",
       "home": "Levante",
       "away": "Alavés",
       "homeScore": null,
@@ -2840,17 +2829,6 @@
     },
     {
       "league": "Bundesliga",
-      "home": "Hamburg SV",
-      "away": "Schalke 04",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2026-12-11T19:30Z",
-      "gameDate": "2026-12-11T19:30Z",
-      "winner": null
-    },
-    {
-      "league": "Bundesliga",
       "home": "Borussia Dortmund",
       "away": "FC Augsburg",
       "homeScore": null,
@@ -4123,17 +4101,6 @@
       "status": "scheduled",
       "time": "2027-03-06T20:00Z",
       "gameDate": "2027-03-06T20:00Z",
-      "winner": null
-    },
-    {
-      "league": "Serie A",
-      "home": "Udinese",
-      "away": "Frosinone",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2026-12-11T19:45Z",
-      "gameDate": "2026-12-11T19:45Z",
       "winner": null
     },
     {
@@ -5557,17 +5524,6 @@
     },
     {
       "league": "Ligue 1",
-      "home": "AJ Auxerre",
-      "away": "Toulouse",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2026-12-11T19:45Z",
-      "gameDate": "2026-12-11T19:45Z",
-      "winner": null
-    },
-    {
-      "league": "Ligue 1",
       "home": "Paris Saint-Germain",
       "away": "Paris FC",
       "homeScore": null,
@@ -6546,5 +6502,5 @@
       "winner": null
     }
   ],
-  "updatedAt": "2026-12-11T18:05:09.658Z"
+  "updatedAt": "2026-12-12T09:28:21.934Z"
 }
